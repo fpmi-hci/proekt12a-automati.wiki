@@ -1,3 +1,3 @@
-<h2 align="center">
+<p align="center">
 <a href="wiki/Home">На главную</a>
-</h2>
+</p>
