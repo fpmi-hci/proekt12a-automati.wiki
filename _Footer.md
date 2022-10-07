@@ -1,5 +1,1 @@
-</p>
-<p align="center"></p>
-<br>
-
-[Назад на главную](wiki/Home)
+<div align="center"><a href="wiki/Home">На главную</a></div>
