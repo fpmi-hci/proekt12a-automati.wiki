@@ -1,6 +1,6 @@
 ## Описание API
 
-Запросы API можно просмотреть на [Heroku](https://automati-develop.herokuapp.com/swagger-ui/#/cart-controller). Для демонстрации используется Swagger UI.
+Запросы API можно просмотреть на [Amazon](http://readmeapplication-env.eba-5kjirdez.us-east-1.elasticbeanstalk.com/swagger-ui/#/). Для демонстрации используется Swagger UI.
 
 API позволяет осуществлять к доступ информации в базе данных, а также к процессом обработки данных на уровне сервера.
 
